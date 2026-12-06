@@ -44,7 +44,7 @@ For example:
 
 ` + "```console" + `
 $ fclone version
-fclone v0.1.2-dev
+fclone v0.1.3-dev
 - rclone v1.76.0-DEV
 - os/version: ubuntu 18.04 (64 bit)
 - os/kernel: 4.15.0-136-generic (x86_64)

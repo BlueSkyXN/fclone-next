@@ -39,7 +39,7 @@ Maintainers should also read the
 
 ## Releases
 
-See the [unreleased changes](docs/release-notes-unreleased.md) for updates since the latest fclone release.
+See the [fclone v0.1.3 release notes](docs/release-notes-v0.1.3.md) for the changes in this version.
 
 Install fclone only from this repository's
 [GitHub Releases](https://github.com/BlueSkyXN/fclone-next/releases). Release
@@ -91,7 +91,7 @@ fclone and rclone-core versions. The upstream self-update command is not
 registered in any fclone build. Release builds set the fclone version explicitly:
 
 ```console
-make fclone FCLONE_VERSION=v0.1.2
+make fclone FCLONE_VERSION=v0.1.3
 ```
 
 To include the `cmount` implementation on a platform with the required FUSE
