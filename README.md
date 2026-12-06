@@ -78,7 +78,7 @@ project's releases instead.
 
 ## Building fclone
 
-Go 1.26 or newer is required. Go 1.27.3 is recommended and is the toolchain
+Go 1.26 or newer is required. Go 1.27.4 is recommended and is the toolchain
 used for release builds.
 
 ```console

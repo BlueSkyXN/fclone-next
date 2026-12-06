@@ -238,7 +238,7 @@ rclone release comparison is disabled and prints the installed versions.
 ## Build and runtime compatibility
 
 - Minimum supported Go version: Go 1.26.
-- Recommended and release Go version: Go 1.27.3.
+- Recommended and release Go version: Go 1.27.4.
 - `selfupdate` is absent even from a default `go build`; `make fclone` also
   passes the `noselfupdate` tag as a defensive build constraint.
 - Add `cmount` only when the target platform's FUSE development dependencies

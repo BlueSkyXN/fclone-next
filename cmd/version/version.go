@@ -50,7 +50,7 @@ fclone v0.1.2-dev
 - os/kernel: 4.15.0-136-generic (x86_64)
 - os/type: linux
 - os/arch: amd64
-- go/version: go1.27.3
+- go/version: go1.27.4
 - go/linking: static
 - go/tags: none
 ` + "```" + `
