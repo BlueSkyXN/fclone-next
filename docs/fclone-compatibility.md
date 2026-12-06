@@ -2,8 +2,8 @@
 
 ## Scope
 
-fclone is based on the signed rclone v1.75.0 release at upstream commit
-`9ee9d0a0c` and restores selected behavior from the
+fclone is based on the signed rclone v1.76.0 release at upstream commit
+`e982ff366` and restores selected behavior from the
 historical fclone/gclone family as a new implementation. The goal is practical
 configuration and command compatibility, not bug-for-bug reproduction of an
 old rclone release.
@@ -237,8 +237,8 @@ rclone release comparison is disabled and prints the installed versions.
 
 ## Build and runtime compatibility
 
-- Minimum supported Go version: Go 1.25.
-- Recommended and release Go version: Go 1.26.5.
+- Minimum supported Go version: Go 1.26.
+- Recommended and release Go version: Go 1.27.3.
 - `selfupdate` is absent even from a default `go build`; `make fclone` also
   passes the `noselfupdate` tag as a defensive build constraint.
 - Add `cmount` only when the target platform's FUSE development dependencies

@@ -1,8 +1,8 @@
 fclone
 ======
 
-This source tree is based on the signed upstream rclone v1.75.0 release at
-commit 9ee9d0a0cafd5e5fe3b271d2280b090ab6e64048. Exact embedded-core coordinates
+This source tree is based on the signed upstream rclone v1.76.0 release at
+commit e982ff36668f5130d94b4f70409babb3d964df42. Exact embedded-core coordinates
 for published artifacts are recorded in each versioned release note.
 
 rclone is Copyright (C) 2012-2026 The Rclone Authors and is distributed under

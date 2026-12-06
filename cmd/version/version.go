@@ -44,13 +44,13 @@ For example:
 
 ` + "```console" + `
 $ fclone version
-fclone v0.1.2
-- rclone v1.75.0-DEV
+fclone v0.1.2-dev
+- rclone v1.76.0-DEV
 - os/version: ubuntu 18.04 (64 bit)
 - os/kernel: 4.15.0-136-generic (x86_64)
 - os/type: linux
 - os/arch: amd64
-- go/version: go1.16
+- go/version: go1.27.3
 - go/linking: static
 - go/tags: none
 ` + "```" + `
